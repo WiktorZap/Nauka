@@ -2,7 +2,7 @@
 
 int main(){
 
-	printf("siema");
+	printf("siema slepa enia");
 
 	return 0;
 }
