@@ -1,13 +1,17 @@
 #include <stdio.h>
-
+#define ROZMIAR 11
 int main(){
 
-	int Tablica[5] = { 1, 2, 3, 4, 5 };
-	printf("Tablica[0] = %d\n", Tablica[0]);
-	printf("Tablica[1] = %d\n", Tablica[1]);
-	printf("Tablica[2] = %d\n", Tablica[2]);
-	printf("Tablica[3] = %d\n", Tablica[3]);
-	printf("Tablica[4] = %d\n", Tablica[4]);
+	int tab[ROZMIAR]; //deklaracja tablicy
+	for (int i = 0; i < ROZMIAR; i++) { //wypełnianie tablicy liczbami od 0 do 10 najpierw w pętli for deklarujemy zmienną i, która będzie pełniła rolę indeksu tablicy. Wartość i jest inicjalizowana na 0, a następnie sprawdzany jest warunek i < ROZMIAR. Jeśli warunek jest spełniony, wykonywane jest ciało pętli, w którym przypisujemy do elementu tablicy o indeksie i wartość i. Po wykonaniu ciała pętli zwiększamy wartość i o 1 (i++). Pętla powtarza się, aż warunek i < ROZMIAR przestanie być spełniony.
+		tab[i] = i;
+	}
+
+	printf("Elementy tablicy: "); //wyświetlanie elementów tablicy
+	for (int i = 0; i < ROZMIAR; i++) {
+		printf("%d ", tab[i]);
+	}
+	
 
 	return 0;
 }
