@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Nauka.vcxproj" Id="2e1e65ed-a8cc-455b-83f0-6d3861a9d877" />
+</Solution>
